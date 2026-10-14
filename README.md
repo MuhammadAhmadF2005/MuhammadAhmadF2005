@@ -19,18 +19,13 @@ researching physics-informed neural networks. building things when the research 
 |---|---|---|
 | [autoship](https://github.com/MuhammadAhmadF2005/AutoShip) | containerized code analysis dashboard, live on aws ec2 | fastapi · docker · github actions |
 | [gikigo](https://github.com/MuhammadAhmadF2005/Delivery-Service) | campus p2p delivery app | react · node · postgresql |
-| [jarvis](https://github.com/MuhammadAhmadF2005) | self-hosted personal ai assistant w/ discord bot | fastapi · sqlite · gemini · oracle cloud |
+| [psybot](https://github.com/MuhammadAhmadF2005/Psybot) | sPsyBot: Psychological Screening & Monitoring Chatbot | fastapi · postgres · llama · asw ec2 |
 | [faisal engineering](https://faisalengineering.com.pk) | corporate site for a 50-person manufacturing business | react · vite · vercel · supabase |
 
 **stack**
-- ml/research: pytorch · numpy · scipy · latex
-- web: react · fastapi · supabase · docker
-- systems: c/c++ · risc-v · linux
-
----
-
-[![github stats](https://readme-stats-olive-eta.vercel.app/api?username=MuhammadAhmadF2005&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&rank_icon=github&count_private=true)](https://github.com/MuhammadAhmadF2005)
-[![top langs](https://readme-stats-olive-eta.vercel.app/api/top-langs/?username=MuhammadAhmadF2005&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&hide=jupyter%20notebook,html)](https://github.com/MuhammadAhmadF2005)
+- ml/research: pytorch · tensorflow . numpy · scipy · latex
+- web: react · fastapi · supabase · docker . postgres
+- systems: c/c++ · risc-v · linux . xv6
 
 ---
 
