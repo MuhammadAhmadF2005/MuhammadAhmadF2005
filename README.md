@@ -19,7 +19,7 @@ researching physics-informed neural networks. building things when the research 
 |---|---|---|
 | [autoship](https://github.com/MuhammadAhmadF2005/AutoShip) | containerized code analysis dashboard, live on aws ec2 | fastapi · docker · github actions |
 | [gikigo](https://github.com/MuhammadAhmadF2005/Delivery-Service) | campus p2p delivery app | react · node · postgresql |
-| [psybot](https://github.com/MuhammadAhmadF2005/Psybot) | sPsyBot: Psychological Screening & Monitoring Chatbot | fastapi · postgres · llama · asw ec2 |
+| [psybot](https://github.com/MuhammadAhmadF2005/Psybot) | PsyBot: Psychological Screening & Monitoring Chatbot | fastapi · postgres · llama · asw ec2 |
 | [faisal engineering](https://faisalengineering.com.pk) | corporate site for a 50-person manufacturing business | react · vite · vercel · supabase |
 
 **stack**
