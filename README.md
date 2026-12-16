@@ -8,8 +8,6 @@ researching physics-informed neural networks. building things when the research 
 
 **current**
 - research assistant @GIKI
-- building delta based systems for Industrial HMIs
-- training a model to detect anomalies before breaks in industrial operations
 - published a paper on PINNs for battery health on IEEE ICET
 - co-authoring a journal paper on PINNs (draft check @ [PIRIA](https://github.com/MuhammadAhmadF2005/PIRIA)
 
